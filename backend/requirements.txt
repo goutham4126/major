@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+# Add ultralytics dependencies safely (macOS might complain on certain OpenCV headless versions but we'll try)
+ultralytics
+ensemble-boxes
+opencv-python
+torch
+torchvision
+torchaudio
